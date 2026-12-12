@@ -4,8 +4,8 @@
 
 **CoatCheck\*** is a smart, highly reactive, and playful weather desk built specifically for miniature painters, scale modelers, and hobbyists. It translates raw weather forecasts from the National Weather Service (NWS) into direct, actionable hobby advisories (ideal spray painting windows, dry-tip alerts, or clear-coat varnish frosting threats).
 
-The live application is hosted at: **[paperhurts.github.io/coatcheck/](https://paperhurts.github.io/coatcheck/)**
-And you can play with a full scenario playground at: **[paperhurts.github.io/coatcheck/example.html](https://paperhurts.github.io/coatcheck/example.html)**
+The live application is hosted at: **[toys.paperhurts.com/coatcheck/](https://toys.paperhurts.com/coatcheck/)**
+And you can play with a full scenario playground at: **[toys.paperhurts.com/coatcheck/example.html](https://toys.paperhurts.com/coatcheck/example.html)**
 
 ---
 
@@ -77,7 +77,7 @@ The [interactive sisters sample](sisters-preview.html) includes six illustrative
 Pick your companion under **♡ Theme** first: it becomes the app icon when you install. To switch the icon later, remove CoatCheck from your home screen and add it again.
 
 ### On iOS (Safari)
-1.  Navigate to your live link: `https://paperhurts.github.io/coatcheck/`
+1.  Navigate to your live link: `https://toys.paperhurts.com/coatcheck/`
 2.  Tap the **Share** button (the arrow-out-of-box icon).
 3.  Scroll down and tap **Add to Home Screen**.
 4.  Launch **CoatCheck\*** directly from your home screen as a full-screen, standalone app!
@@ -93,6 +93,15 @@ Pick your companion under **♡ Theme** first: it becomes the app icon when you 
 Since the entire application is written using **pure Vanilla HTML, CSS, and JS**, there are zero dependencies or build scripts to compile:
 *   Simply clone the files and open `index.html` or `example.html` directly in any web browser!
 *   To host it, simply push the repository to **GitHub Pages** (Settings → Pages → Source: Deploy from branch).
+
+## Publishing
+
+Merging to `main` does not publish by itself. The toys site rebuilds daily and picks up `main` then; to
+publish now, run:
+
+```
+gh workflow run deploy.yml -R paperhurts/toys
+```
 
 ---
 
